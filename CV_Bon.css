@@ -1,0 +1,169 @@
+
+* {
+    margin:  0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: #FFF9ED;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor {
+    background-color: #FFE0DF;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 800px;
+    margin: 50px;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.contenedor .parte_rosa {
+    position: relative;
+    background: #fab5b7;
+    padding: 40px;
+}
+
+.perfil{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #FFE0DF;
+}
+
+.perfil .foto{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.perfil .foto fotos/pfp_temporal{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.perfil h2{
+    color:#FFF9ED;
+    font-size: 1.5em;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.4em;
+}
+
+.perfil h2 span{
+    font-size: 0.8em;
+    font-weight: 300;
+
+}
+
+.contacto{
+    padding-top: 40px;
+
+}
+
+.titulo{
+    color: #FFF9ED;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.contacto u1{
+    position: relative;
+}
+
+.contacto ul li{
+    position: relative;
+    list-style: none;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.contacto ul li .icono{
+    display: inline-block;
+    width: 25px;
+    font-size: 20px;
+    color: #FFE0DF;
+}
+
+.contacto ul li span{
+    color: #FFF9ED;
+    font-weight: 400;
+}
+
+
+
+.contenedor .cuerpo {
+    position: relative;
+    background: #FFE0DF;
+    padding: 40px;
+}
+
+.contenido{
+    margin-top: 20px;
+    margin-bottom: 40px;
+
+}
+
+.contenido:last-child{
+    margin-bottom: 0;
+
+}
+
+.titulo2{
+    color: #965a71;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+p{
+    color:#965a71;
+
+}
+
+.contenido .caja{
+    display: flex;
+    flex-direction: row;
+    margin: 20px 0;
+}
+
+.contenido .caja .año h5{
+    color: #965a71;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.contenido ul li{
+    position: relative;
+    list-style: none;
+    margin: 10px 0;
+}
+
+.contenido ul li .icono{
+    display: inline-block;
+    width: 25px;
+    font-size: 18px;
+    color: #965a71;
+}
+
+.contenido ul li span{
+    color: #965a71;
+    font-weight: 300;
+}
